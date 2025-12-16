@@ -1,0 +1,113 @@
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+main > img {
+    width: 50%;
+}
+
+.botoes {
+    padding: 50px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.botoes > button {
+    padding: 20px;
+    background: #b30000;
+    color: white;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+@media (min-width: 2000px) {
+    header > h1 {
+        font-size: 65px;
+    }
+
+    header > p {
+        font-size: 50px;
+    }
+
+    main > h2 {
+        font-size: 50px;
+    }
+
+    main > p {
+        font-size: 40px;
+    }
+
+    #meuBotao {
+        font-size: 40px;
+    }
+
+    footer > p {
+        font-size: 40px;
+    }
+}
+
+@media (min-width: 1450px) and (max-width: 1999px) {
+    header > h1 {
+        font-size: 50px;
+    }
+
+    header > p {
+        font-size: 40px;
+    }
+
+    main > h2 {
+        font-size: 40px;
+    }
+
+    main > p {
+        font-size: 30px;
+    }
+
+    #meuBotao {
+        font-size: 30px;
+    }
+
+    footer > p {
+        font-size: 30px;
+    }
+}
+
+@media (min-width: 1000px) and (max-width: 1449px) {
+    main > p {
+        font-size: 20px;
+    }
+}
+
